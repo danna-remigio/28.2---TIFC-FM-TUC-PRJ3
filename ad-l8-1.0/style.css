@@ -1,0 +1,23 @@
+html {
+    height: 100%;
+    width: 100%;
+  }
+/* General */
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.col-2,
+.col-8 {
+  min-height: 300px;
+}
+
+aside {
+  font-size: 0.9rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
